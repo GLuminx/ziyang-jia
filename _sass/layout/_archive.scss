@@ -27,19 +27,19 @@
   }
 }
 
-/* Research page only: page title > section headings > paper titles.
-   Section headings and paper titles were both bare/styled h2 at $type-size-4. */
-.archive:has(.research-section-title) {
+/* Research page only (explicit wrapper class; no :has()).
+   Target hierarchy: page title ~2em > sections ~1.6em > paper titles ~1.1em. */
+.archive.research-hierarchy {
   > .page__title {
-    font-size: $type-size-2; // was $type-size-3 via h1 (~1.563em)
+    font-size: 2em !important;
   }
 
   .research-section-title {
-    font-size: $type-size-3; // was $type-size-4 via h2 (~1.25em)
+    font-size: 1.6em !important;
   }
 
   .archive__item-title {
-    font-size: $type-size-4; // was inherited h2 $type-size-4; keep, now below sections
+    font-size: 1.1em !important;
   }
 }
 
